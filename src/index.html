@@ -2,18 +2,40 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vanilla App Template</title>
+    <title>To-Do List</title>
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
-  <body class="theme-dark">
-    <load src="./partials/header.html" />
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>To-Do List</h1>
+        <button id="theme-toggle" class="theme-toggle">Toggle Theme</button>
+      </header>
 
-    <main>
-      <!-- Loads the specified .html file -->
-      <load src="./partials/tasks-list.html" />
-    </main>
+      <form id="task-form" class="task-form">
+        <div class="form-group">
+          <label for="task-title">Task Title</label>
+          <input
+            type="text"
+            id="task-title"
+            placeholder="Enter task title"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="task-text">Task Description</label>
+          <input
+            type="text"
+            id="task-text"
+            placeholder="Enter task description"
+          />
+        </div>
+        <button type="submit" class="btn">Add Task</button>
+      </form>
+
+      <ul id="task-list" class="task-list"></ul>
+    </div>
 
     <script type="module" src="./main.js"></script>
   </body>
